@@ -100,7 +100,7 @@ The scraped links are stored in a database and displayed in a clean table format
 ## 👤 Author
 
 **Mohd Saqib**
-📧 Email: [your.email@example.com](mailto:your.email@example.com)
+📧 Email: [saqibansari2011@gmail.com]([saqibansari2011@gmail.com)
 💻 GitHub: [imsaqib04](https://github.com/imsaqib04)
 
 ---
